@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.heading {
+    background-image: url ("https://img.freepik.com/free-photo/view-old-tree-lake-with-snow-covered-mountains-cloudy-day_181624-28954.jpg?t=st=1717333569~exp=1717337169~hmac=a27c1e0799372f9a68806f714196511eaf98cadddb0d0bb7dd5202afebfd6aef&w=1480");
+    text-align: center;
+    cover: 100px;
+    font-family: "lobster";
+
+}
+
+.image {
+    height: 300px;
+    width: 300px;
+    border-radius: 13px;
+}
+
+.place {
+    background-color: lightblue;
+    border-radius: 13px;
+    padding: 22px;
+    margin: 22px;
+    text-align: center;
+    font-family: "lobster";
+}
+
+.heading-line {
+    text-decoration: underline;
+}
